@@ -78,20 +78,6 @@ FILES / ENVIRONMENT / AUTHENTICATION / EXIT STATUS / COMPATIBILITY /
 AUTHORS / SEE ALSO
 ```
 
-Footer:
-
-```text
-YLSSH 1.2.0                 Yinglian Studio                 YLSSH(1)
-```
-
-The **about page** always prints exactly three lines:
-
-```text
-About
-YLSSH For Yinglian Studio.
-© Yinglian Studio 2026.
-```
-
 ---
 
 ## Protocol and algorithm compatibility
