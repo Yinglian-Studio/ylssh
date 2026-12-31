@@ -80,21 +80,6 @@ NAME / SYNOPSIS / DESCRIPTION / COMMANDS / OPTIONS / EXAMPLES /
 FILES / ENVIRONMENT / AUTHENTICATION / EXIT STATUS / COMPATIBILITY /
 AUTHORS / SEE ALSO
 ```
-
-页脚：
-
-```text
-YLSSH 1.2.0                 Yinglian Studio                 YLSSH(1)
-```
-
-**关于页**固定三行输出：
-
-```text
-About
-YLSSH For Yinglian Studio.
-© Yinglian Studio 2026.
-```
-
 ---
 
 ## 协议与算法兼容
